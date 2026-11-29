@@ -1,0 +1,7 @@
+{
+  "name": "NovaCraft x402 API",
+  "description": "Pay-per-call Web3 security and launch media API settled in USDC on Base via x402 v2 and Streamable HTTP MCP: POST /api/v1/solidity-triage ($0.05), POST /api/v1/token-risk-brief ($0.02), and POST /api/v1/video-storyboard ($0.03).",
+  "logoUrl": "/logos/novacraft-x402-api.png",
+  "websiteUrl": "https://novacraft-x402-api-981337528602.us-central1.run.app",
+  "category": "Services/Endpoints"
+}
