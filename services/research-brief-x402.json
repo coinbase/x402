@@ -1,0 +1,14 @@
+{
+  "name": "research-brief-x402",
+  "description": "Pay-per-call AI research brief API. Send a topic, get a cited structured research brief. No subscription, no API key.",
+  "url": "https://research-brief-x402.lengrowth.workers.dev/paid",
+  "pricing": {
+    "amount": "10000",
+    "asset": "USDC",
+    "network": "base",
+    "scheme": "exact"
+  },
+  "payTo": "0x6bf8ac13aaf4c928b75998cf06ce256e59936400",
+  "category": "research",
+  "tags": ["ai", "research", "briefing", "x402", "agent"]
+}
