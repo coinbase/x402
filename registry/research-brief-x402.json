@@ -1,0 +1,22 @@
+{
+  "name": "Research Brief API",
+  "description": "Get a cited, structured research brief on any topic with one API call. Returns JSON with summary, key points, and sources. Pay-per-call via x402 USDC.",
+  "url": "https://research-brief-x402.lengrowth.workers.dev",
+  "paidEndpoint": "https://research-brief-x402.lengrowth.workers.dev/paid",
+  "pricing": {
+    "scheme": "exact",
+    "network": "base",
+    "asset": "USDC",
+    "amount": "10000",
+    "amountUSD": 0.01
+  },
+  "payTo": "0x6bf8ac13aaf4c928b75998cf06ce256e59936400",
+  "category": "research",
+  "tags": ["research", "ai", "knowledge", "x402"],
+  "method": "GET",
+  "parameters": {
+    "topic": "The research topic or question (query parameter)"
+  },
+  "responseFormat": "application/json",
+  "example": "GET /paid?topic=quantum+computing"
+}
