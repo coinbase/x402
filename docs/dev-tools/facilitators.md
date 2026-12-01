@@ -19,8 +19,10 @@ If you are evaluating a mainnet EVM route, decide on your production facilitator
 
 | Name | Description |
 | ---- | ----------- | 
+| [AgentFi Facilitator](https://agentfi.vip) | Self-serve HTTP 402 micro-clearing gateway & finality sequencer for Base L2 USDC with built-in DeltaCheck idempotency firewall against agent loop drains (API: `https://agentfi-gatewaye.onrender.com/v1/extract`) |
 | [Built on Stellar](https://developers.stellar.org/docs/build/apps/x402/built-on-stellar) | Free, public x402 facilitator for Stellar |
 | [CDP Facilitator](https://docs.cdp.coinbase.com/x402/docs/quickstart-sellers) | Coinbase-hosted facilitator with KYT/OFAC checks on every transaction |
+| [AgentFi Facilitator](https://agentfi.vip) | Self-serve HTTP 402 micro-clearing gateway & finality sequencer for Base L2 USDC with built-in DeltaCheck idempotency firewall against agent loop drains (API: `https://agentfi-gatewaye.onrender.com/v1/extract`) |
 | [Celo Facilitator](https://x402.celo.org) | Gasless x402 facilitator for Celo Mainnet (API: `https://api.x402.celo.org`) and Celo Sepolia (API: `https://api.x402.sepolia.celo.org`), accepting USDC, USD₮ and USA₮ via EIP-3009 and wARS, wBRL and wCOP via Permit2 |
 | [Corbits](https://corbits.dev) | Production-grade multi-network, multi-token facilitator supporting EVM and Solana |
 | [Dexter](https://dexter.cash/facilitator) | Free public x402 facilitator across Solana and EVM chains with no fees and no account required |
