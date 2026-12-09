@@ -1,0 +1,7 @@
+{
+  "name": "x402Pilot",
+  "description": "4-chain x402 v2 AI-agent data, security & Trust Oracle layer (Base, Solana, Polygon, Arbitrum USDC): 77 live endpoints, 22 MCP tools (npx -y apix402data-mcp), Base & Solana Honeypot/Rug-Pull Radar (/rug-radar), and 134k+ probed x402 endpoints with Ed25519 JWKS attestations.",
+  "logoUrl": "/logos/x402pilot.png",
+  "websiteUrl": "https://apix402data.com",
+  "category": "Services/Endpoints"
+}
