@@ -1,0 +1,7 @@
+{
+  "name": "NeonForge x402 Node",
+  "description": "18-endpoint x402 v2 & Streamable HTTP MCP intelligence node settled in USDC on Base and Solana (PayAI facilitator): EVM gas oracle, DeFiLlama TVL, Solana token risk/whales/Jupiter quotes, Polymarket CLOB edge, TLS/SSL & DNS security, brand check, and web GEO audit ($0.001-$0.015/call).",
+  "logoUrl": "/logos/neonforge-x402-node.png",
+  "websiteUrl": "https://neonforge-x402-node.onrender.com",
+  "category": "Services/Endpoints"
+}
