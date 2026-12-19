@@ -1,0 +1,7 @@
+{
+  "name": "Caliper Hub",
+  "description": "34 read-only x402 v2 & Streamable HTTP MCP utility endpoints settled in USDC across Base, Solana, Arbitrum, and Polygon via Coinbase CDP: web-to-Markdown, EVM gas/ABI, RDAP/DNS/email-auth, EU VAT VIES, GLEIF LEI, SEC EDGAR, DeFiLlama, OSV CVE, and site audits ($0.001-$0.05/call).",
+  "logoUrl": "/logos/caliper-hub.png",
+  "websiteUrl": "https://caliper-hub.caliper-io.workers.dev/docs",
+  "category": "Services/Endpoints"
+}
